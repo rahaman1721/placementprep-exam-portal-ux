@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="PlacementPrep Pro — Exam Portal UX" />
+</div>
+
 # PlacementPrep Pro — Online Proctored Examination & Coding Test Platform | UI/UX Case Study
 
 [![Design System](https://img.shields.io/badge/Figma-Design_System-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://figma.com)
