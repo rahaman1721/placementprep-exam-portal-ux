@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const root = process.cwd();
+const root = path.resolve(import.meta.dirname, '..');
 
 describe('Design Tokens & Documentation Hygiene', () => {
   it('validates tokens/design-tokens.json schema & hex color format', () => {
