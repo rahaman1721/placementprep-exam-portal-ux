@@ -1,0 +1,17 @@
+{
+  "product": "PlacementPrep Pro Exam & Coding Platform",
+  "theme": "focused-assessment",
+  "color": {
+    "backgroundWorkspace": "#F4F6F9",
+    "surfacePanel": "#FFFFFF",
+    "primaryBlue": "#2563EB",
+    "stateAnsweredGreen": "#16A34A",
+    "stateSkippedRed": "#DC2626",
+    "stateReviewPurple": "#8B5CF6",
+    "stateUnvisitedGray": "#64748B",
+    "textPrimary": "#0F172A"
+  },
+  "spacing": { "baseUnit": 8, "splitPaneGap": 16, "editorPadding": 16 },
+  "typography": { "uiFont": "Inter", "codeEditorFont": "JetBrains Mono" },
+  "radius": { "panel": 10, "button": 8, "paletteCell": 6 }
+}
